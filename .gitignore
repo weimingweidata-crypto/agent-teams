@@ -1,0 +1,6 @@
+# upstream 仓库克隆（agentscope-ai/AgentTeams），不重复上传
+AgentTeams/
+
+# 系统/编辑器文件
+.DS_Store
+.idea/
